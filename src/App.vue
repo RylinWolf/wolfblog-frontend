@@ -2,6 +2,7 @@
 import { ref } from 'vue'
 import { ElConfigProvider } from 'element-plus'
 import type { ComponentSize } from 'element-plus'
+import NavBar from '@/components/NavBar.vue'
 
 const zIndex = ref(3000)
 const size = ref<ComponentSize>('small')
@@ -9,7 +10,8 @@ const size = ref<ComponentSize>('small')
 
 <template>
   <el-config-provider :size="size" :z-index="zIndex">
-    <app />
+    <NavBar />
+    <router-view />
   </el-config-provider>
 </template>
 
